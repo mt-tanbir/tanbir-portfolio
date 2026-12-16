@@ -10,6 +10,26 @@ const ProjectsData = [
     demo: "https://miawithoutborders.com/",
   },
   {
+    id: "bau-sauber",
+    name: "Bau Sauber",
+    category: "German Construction-Supply Trade Shop",
+    technologies: ["WordPress", "Elementor", "WooCommerce Germanized"],
+    images: [{ src: "/projects/bau-sauber.webp", label: "Homepage" }],
+    description:
+      "German trade catalogue with six product categories, variable products, net-price VAT display, and AJAX search.",
+    demo: "https://bau-sauber.com/",
+  },
+  {
+    id: "the-gee-team",
+    name: "The Gee Team",
+    category: "Houston Real Estate",
+    technologies: ["WordPress", "Elementor", "Lofty IDX"],
+    images: [{ src: "/projects/the-gee-team.webp", label: "Homepage" }],
+    description:
+      "Live HAR MLS listings with city search, property details, client portal access, and lead-capture forms.",
+    demo: "https://thegeeteam.com/",
+  },
+  {
     id: "tcb-grading",
     name: "TCB Grading",
     category: "Trading Card Grading Service",
@@ -18,6 +38,39 @@ const ProjectsData = [
     description:
       "Card grading submissions with five slab tiers, expedited options, insert colour matching, and tracked shipping and insurance guidance.",
     demo: "https://tcbgrading.com/",
+  },
+  {
+    id: "bedford-autohouse",
+    name: "Bedford Autohouse",
+    category: "UK Used-Car Dealership",
+    technologies: ["WordPress", "Elementor Pro", "WooCommerce"],
+    images: [{ src: "/projects/bedford-autohouse.webp", label: "Homepage" }],
+    description:
+      "Vehicle listings with mileage, MOT and service records, brand browsing, and a quick valuation enquiry form.",
+    demo: "https://bedfordautohouse.co.uk/",
+  },
+  {
+    id: "luxe-mantra",
+    name: "Luxe Mantra",
+    category: "Irish D2C Skincare Store",
+    technologies: ["WordPress", "Elementor Pro", "WooCommerce", "WooPayments"],
+    images: [
+      { src: "/projects/luxe-mantra-home.webp", label: "Homepage" },
+      { src: "/projects/luxe-mantra-about.webp", label: "About page" },
+    ],
+    description:
+      "Skincare products and bundles with VAT-inclusive pricing, card checkout, Meta catalogue sync, and EU policy pages.",
+    demo: "https://luxemantra.ie/",
+  },
+  {
+    id: "best-key-sound",
+    name: "Best Key Sound",
+    category: "Custom Music and Soundtracks",
+    technologies: ["WordPress", "Elementor Pro", "WooCommerce", "JetEngine"],
+    images: [{ src: "/projects/best-key-sound.webp", label: "Homepage" }],
+    description:
+      "Custom songs and soundtracks by genre, with sample tracks to listen to, style and delivery options, and online ordering.",
+    demo: "https://bestkeysound.com/",
   },
   {
     id: "naturalislens-photography",
@@ -36,68 +89,10 @@ const ProjectsData = [
     demo: "https://skyblue-dunlin-953272.hostingersite.com/",
   },
   {
-    id: "best-key-sound",
-    name: "Best Key Sound",
-    category: "Custom Music and Soundtracks",
-    technologies: ["WordPress", "Elementor Pro", "WooCommerce", "JetEngine"],
-    images: [{ src: "/projects/best-key-sound.webp", label: "Homepage" }],
-    description:
-      "Custom songs and soundtracks by genre, with sample tracks to listen to, style and delivery options, and online ordering.",
-    demo: "https://bestkeysound.com/",
-  },
-  {
-    id: "bedford-autohouse",
-    name: "Bedford Autohouse",
-    category: "UK Used-Car Dealership",
-    technologies: ["WordPress", "Elementor Pro", "WooCommerce"],
-    images: [{ src: "/projects/bedford-autohouse.webp", label: "Homepage" }],
-    description:
-      "Vehicle listings with mileage, MOT and service records, brand browsing, and a quick valuation enquiry form.",
-    demo: "https://bedfordautohouse.co.uk/",
-  },
-  {
-    id: "the-gee-team",
-    name: "The Gee Team",
-    category: "Houston Real Estate",
-    technologies: ["WordPress", "Elementor", "Lofty IDX"],
-    images: [{ src: "/projects/the-gee-team.webp", label: "Homepage" }],
-    description:
-      "Live HAR MLS listings with city search, property details, client portal access, and lead-capture forms.",
-    demo: "https://thegeeteam.com/",
-  },
-  {
-    id: "bau-sauber",
-    name: "Bau Sauber",
-    category: "German Construction-Supply Trade Shop",
-    technologies: ["WordPress", "Elementor", "WooCommerce Germanized"],
-    images: [{ src: "/projects/bau-sauber.webp", label: "Homepage" }],
-    description:
-      "German trade catalogue with six product categories, variable products, net-price VAT display, and AJAX search.",
-    demo: "https://bau-sauber.com/",
-  },
-  {
-    id: "luxe-mantra",
-    name: "Luxe Mantra",
-    category: "Irish D2C Skincare Store",
-    technologies: ["WordPress", "Elementor Pro", "WooCommerce", "WooPayments"],
-    images: [
-      { src: "/projects/luxe-mantra-home.webp", label: "Homepage" },
-      { src: "/projects/luxe-mantra-about.webp", label: "About page" },
-    ],
-    description:
-      "Skincare products and bundles with VAT-inclusive pricing, card checkout, Meta catalogue sync, and EU policy pages.",
-    demo: "https://luxemantra.ie/",
-  },
-  {
     id: "london-worktops-experts",
     name: "London Worktops Experts",
     category: "London Stone Worktops",
-    highlights: [
-      "Stone material pages",
-      "Kitchen visualiser",
-      "Installation gallery",
-      "Quote & WhatsApp enquiries",
-    ],
+    technologies: ["WordPress", "Elementor Pro", "WooCommerce"],
     images: [
       { src: "/projects/london-worktops-experts.webp", label: "Homepage" },
     ],
@@ -109,12 +104,7 @@ const ProjectsData = [
     id: "milimodc",
     name: "MiLimoDC",
     category: "Washington, DC Chauffeur Service",
-    highlights: [
-      "Airport transfers",
-      "Executive & event travel",
-      "Service-area pages",
-      "Booking & quote forms",
-    ],
+    technologies: ["WordPress", "Elementor Pro"],
     images: [{ src: "/projects/milimodc.webp", label: "Homepage" }],
     description:
       "Chauffeur and black-SUV services across DC, Maryland and Virginia, with airport transfers, city pages, and booking enquiries.",
