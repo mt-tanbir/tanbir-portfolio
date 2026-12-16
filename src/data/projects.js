@@ -36,6 +36,16 @@ const ProjectsData = [
     demo: "https://skyblue-dunlin-953272.hostingersite.com/",
   },
   {
+    id: "best-key-sound",
+    name: "Best Key Sound",
+    category: "Custom Music and Soundtracks",
+    technologies: ["WordPress", "Elementor Pro", "WooCommerce", "JetEngine"],
+    images: [{ src: "/projects/best-key-sound.webp", label: "Homepage" }],
+    description:
+      "Custom songs and soundtracks by genre, with sample tracks to listen to, style and delivery options, and online ordering.",
+    demo: "https://bestkeysound.com/",
+  },
+  {
     id: "bedford-autohouse",
     name: "Bedford Autohouse",
     category: "UK Used-Car Dealership",
