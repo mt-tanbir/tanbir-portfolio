@@ -20,6 +20,22 @@ const ProjectsData = [
     demo: "https://tcbgrading.com/",
   },
   {
+    id: "naturalislens-photography",
+    name: "NaturalisLens Photography",
+    category: "Fine Art Nature Photography",
+    technologies: ["WordPress", "WooCommerce", "Custom Theme"],
+    images: [
+      { src: "/projects/naturalislens-photography.webp", label: "Homepage" },
+      {
+        src: "/projects/naturalislens-photography-gallery.webp",
+        label: "Featured prints",
+      },
+    ],
+    description:
+      "Fine art nature photography with wildlife, macro, landscape and night-sky galleries, stories from the field, and archival prints from $20.",
+    demo: "https://skyblue-dunlin-953272.hostingersite.com/",
+  },
+  {
     id: "bedford-autohouse",
     name: "Bedford Autohouse",
     category: "UK Used-Car Dealership",
