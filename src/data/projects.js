@@ -1,5 +1,15 @@
 const ProjectsData = [
   {
+    id: "mia-without-borders",
+    name: "Mia Without Borders",
+    category: "Solo Travel Blog and Shop",
+    technologies: ["WordPress", "Elementor Pro", "WooCommerce", "JetEngine"],
+    images: [{ src: "/projects/mia-without-borders.webp", label: "Homepage" }],
+    description:
+      "Solo travel stories, destination guides and digital products, with a shop, maps, itineraries and a free trip budget calculator.",
+    demo: "https://miawithoutborders.com/",
+  },
+  {
     id: "bedford-autohouse",
     name: "Bedford Autohouse",
     category: "UK Used-Car Dealership",
