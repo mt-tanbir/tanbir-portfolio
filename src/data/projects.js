@@ -10,6 +10,16 @@ const ProjectsData = [
     demo: "https://miawithoutborders.com/",
   },
   {
+    id: "tcb-grading",
+    name: "TCB Grading",
+    category: "Trading Card Grading Service",
+    technologies: ["WordPress", "Elementor Pro", "WooCommerce"],
+    images: [{ src: "/projects/tcb-grading.webp", label: "Homepage" }],
+    description:
+      "Card grading submissions with five slab tiers, expedited options, insert colour matching, and tracked shipping and insurance guidance.",
+    demo: "https://tcbgrading.com/",
+  },
+  {
     id: "bedford-autohouse",
     name: "Bedford Autohouse",
     category: "UK Used-Car Dealership",
