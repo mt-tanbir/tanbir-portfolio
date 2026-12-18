@@ -20,6 +20,16 @@ const ProjectsData = [
     demo: "https://bau-sauber.com/",
   },
   {
+    id: "thanq-originals",
+    name: "ThanQ Originals",
+    category: "Fashion E-commerce",
+    technologies: ["WordPress", "Elementor", "WooCommerce"],
+    images: [{ src: "/projects/thanq-originals.webp", label: "Homepage" }],
+    description:
+      "Fashion store with seasonal autumn/winter collections, a visual-first shop experience, and WooCommerce checkout.",
+    demo: "https://thanqoriginals.com/",
+  },
+  {
     id: "the-gee-team",
     name: "The Gee Team",
     category: "Houston Real Estate",
@@ -61,6 +71,16 @@ const ProjectsData = [
     description:
       "Skincare products and bundles with VAT-inclusive pricing, card checkout, Meta catalogue sync, and EU policy pages.",
     demo: "https://luxemantra.ie/",
+  },
+  {
+    id: "atoz-bd",
+    name: "AtoZ BD",
+    category: "Bangladesh Gadget Accessories Store",
+    technologies: ["WordPress", "Elementor", "WooCommerce"],
+    images: [{ src: "/projects/atoz-bd.webp", label: "Homepage" }],
+    description:
+      "Gadget accessories store with searchable catalogue, category browsing, promotional banners, and nationwide home delivery.",
+    demo: "https://atoz-bd.com/",
   },
   {
     id: "best-key-sound",
